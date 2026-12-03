@@ -1,0 +1,54 @@
+[
+  {
+     "nome": "Dragão",
+   "imagem": "imagens/dragao-verde-em-pixel-art-cuspindo-fogo-sprite-de-jogo-de-criatura-fantastica-retro-8-bits_148553-14.png",
+   "descricao": "Um dragão que voa pelos céus incendiando vilarejos.",
+   "ataque": 9,
+   "defesa": 5,
+   "raridade": "Lendária" 
+  },
+
+  {
+     "nome": "Cavaleiro",
+    "imagem": "imagens/pngtree-pixel-art-female-knight-with-black-hair-use-iron-armor-png-image_12554916.png",
+    "descricao": "Guardião do reino, firme como uma muralha.",
+    "ataque": 6,
+    "defesa": 8,
+    "raridade": "Rara" 
+  },
+
+  {
+     "nome": "Mago",
+    "imagem":"imagens/mago-negro.png",
+    "descricao": "Conjura névoas que confundem os inimigos.",
+    "ataque": 7,
+    "defesa": 4,
+    "raridade": "Rara" 
+  },
+
+  {
+     "nome": "Arqueira Élfica",
+   "imagem": "imagens/pixel-art-arctic-elf-archer-260nw-2706614605.png",
+    "descricao": "Nunca erra um alvo na floresta.",
+    "ataque": 6,
+    "defesa": 3,
+    "raridade": "Comum" 
+  },
+
+  {
+     "nome": "Goblin ",
+    "imagem": "imagens/Goblin.png",
+    "descricao": "Pequeno, rápido e cheio de truques sujos.",
+    "ataque": 3,
+    "defesa": 2,
+    "raridade": "Comum" 
+  },
+  { 
+    "nome": "Golem de Pedra",
+    "imagem": "imagens/Golem.png",
+    "descricao": "Lento, mas quase impossível de derrubar.",
+    "ataque": 4,
+    "defesa": 9,
+    "raridade": "Rara"
+  }
+]

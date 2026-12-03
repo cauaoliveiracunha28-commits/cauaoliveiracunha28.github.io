@@ -1,0 +1,71 @@
+:root {
+    --noite: #17102b;
+    --noite-clara: #251a45;
+    --pergaminho: #efe3c2;
+    --tinta: #2a1d12;
+    --ouro: #e0b050;
+    --texto: #ece6f7;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0 auto;
+    padding: 24px 16px 48px;
+    max-width: 900px;
+    background: var(--noite);
+    color: var(--texto);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.5;
+}
+
+h1 { font-size: 2.2rem; margin: 0 0 4px; color: var(--ouro); }
+body > h2 { font-size: 1.2rem; margin: 32px 0 8px; color: var(--ouro); }
+p { margin: 6px 0; }
+
+#cartas { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 14px; margin: 20px 0; }
+
+.carta {
+    padding: 12px;
+    border: 3px solid var(--tinta);
+    border-top-width: 8px;
+    border-radius: 10px;
+    background: var(--pergaminho);
+    color: var(--tinta);
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: transform 0.15s ease;
+}
+
+.carta.comum { border-color: #7d7466; }
+.carta.rara { border-color: #3b86b8; }
+.carta.lendaria { border-color: #c99a14; }
+
+.carta:hover { transform: translateY(-6px); }
+.carta:focus-visible { outline: 3px solid var(--ouro); outline-offset: 3px; }
+.carta h2 { font-size: 1.1rem; margin: 0 0 8px; color: var(--tinta); }
+.carta img { display: block; width: 100%; height: 120px; object-fit: cover; background: #d8c9a0; border-radius: 6px; margin-bottom: 8px; }
+.carta p { margin: 4px 0; }
+
+#resultados { background: var(--noite-clara); border-radius: 10px; padding: 8px 16px; min-height: 48px; }
+#resultados p { margin: 8px 0; }
+#resultados .vitoria { color: var(--ouro); }
+#resultados .derrota { color: #ff9a93; }
+
+#carregamento { color: #b4a9d1; font-style: italic; }
+#carregamento[hidden] { display: none; }
+#pontosJogador, #pontosComputador { font-weight: bold; font-size: 1.2rem; }
+
+#reiniciar {
+    margin-top: 16px;
+    padding: 10px 18px;
+    border: 0;
+    border-radius: 8px;
+    background: var(--ouro);
+    color: var(--tinta);
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#reiniciar:focus-visible { outline: 3px solid var(--texto); outline-offset: 3px; }
